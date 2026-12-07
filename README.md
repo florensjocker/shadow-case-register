@@ -27,7 +27,7 @@ The register has two parts:
 ![How the Shadow Case Register is updated and used](images/register-flow.svg)
 
 - On fixed Mondays each month, one run updates the cases and looks for new comparable projects, and another updates the document register.
-- A large language model codes each new entry on a small set of descriptive dimensions. These codes are a first pass for monitoring. I check the entries that matter for my research and correct the coding where needed.
+- A large language model (Claude, by Anthropic) codes each new entry on a small set of descriptive dimensions. These codes are a first pass for monitoring. I check the entries that matter for my research and correct the coding where needed.
 - The register lives in my Obsidian vault, with a map, a page per case and a view that compares up to three cases side by side.
 - Key documents are stored in institutional storage, separate from the register itself.
 

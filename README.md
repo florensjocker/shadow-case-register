@@ -8,11 +8,10 @@ This repository only describes how the register works and how it is set up. It d
 
 ## Why it exists
 
-My PhD studies three Dutch area developments in depth: Merwe-Vierhavens in Rotterdam, the Marineterrein in Amsterdam and Ringpark Zuid in Tilburg. The register keeps track of comparable projects alongside them. It serves three purposes:
+My PhD studies three Dutch area developments in depth: Merwe-Vierhavens in Rotterdam, the Marineterrein in Amsterdam and Ringpark Zuid in Tilburg. The register keeps track of comparable projects alongside them. It serves two purposes:
 
 1. It places the three research areas within the wider field of practice.
 2. It shows where findings can be checked against projects with comparable conditions.
-3. It provides alternative cases should access to one of the research areas be lost.
 
 ## What it contains
 

@@ -34,9 +34,9 @@ The register has two parts:
 
 ## What it looks like
 
-![An animated illustration of the Shadow Case Register: a case is clicked on the map, its case page opens, and three cases are compared side by side](images/register-demo.svg)
+[![An animated illustration of the Shadow Case Register: a case is clicked on the map, its case page opens, and three cases are compared side by side](images/register-demo.svg)](images/register-demo.svg)
 
-*Illustration of the register in my vault, drawn with example data.* The dashboard shows all cases on a map, how many are due for a check, and a table with location, spatial type, phase and next check. Clicking a case opens its page, with the area outline and its buildings, key facts, a case profile built from the key documents with each statement traced to its source, and the findings. Up to three cases, including the research areas, can be compared side by side in one view.
+*Illustration of the register in my vault, drawn with example data.* Click the image to see it at full size. The dashboard shows all cases on a map, how many are due for a check, and a table with location, spatial type, phase and next check. Clicking a case opens its page, with the area outline and its buildings, key facts, a case profile built from the key documents with each statement traced to its source, and the findings. Up to three cases, including the research areas, can be compared side by side in one view.
 
 ## Scope
 
